@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12322d">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="WuQi 写给秀秀的一封圣诞来信。">
+  <title>给秀秀的圣诞来信 · WuQi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="world" id="world" data-scene="cover">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="veil" aria-hidden="true"></div>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <header class="header">
+      <a href="#" class="brand" id="home" aria-label="回到来信首页"><span class="brand-star">✧</span><span>一封圣诞来信<span class="brand-small">FROM WUQI, TO XIUXIU</span></span></a>
+      <button class="quiet-btn" id="whisper" aria-haspopup="dialog"><span aria-hidden="true">♡</span><span>悄悄话</span></button>
+    </header>
+    <section class="cover scene" id="cover" aria-labelledby="cover-title">
+      <div class="cover-copy">
+        <div class="eyebrow"><span class="ornament-line"></span> CHRISTMAS 2026 <span class="ornament-line"></span></div>
+        <h1 id="cover-title">秀秀，<br>圣诞快乐<span class="period">。</span></h1>
+        <p class="cover-message">今晚的雪、星星和灯火，<br>我都想悄悄分一点给你。</p>
+        <p class="personal">今年的圣诞愿望，有一个名字。</p>
+        <button class="primary" id="start">拆开给你的信 <span aria-hidden="true">↗</span></button>
+        <span class="from">寄信人 <i>WuQi</i></span>
+      </div>
+      <div class="cover-seal" aria-hidden="true"><div class="seal-ring"><span>WITH LOVE</span><strong>✳</strong><span>FOR YOU</span></div></div>
+      <div class="cover-caption"><span class="small-star">✦</span> 轻触夜空，让星光为你落下</div>
+    </section>
+    <section class="journey scene" id="journey" hidden aria-labelledby="chapter-title">
+      <nav class="chapter-nav" aria-label="圣诞来信的五个章节" id="chapter-nav"></nav>
+      <div class="scene-content" id="scene-content">
+        <div class="chapter-copy">
+          <p class="eyebrow" id="chapter-kicker"></p>
+          <h2 id="chapter-title" tabindex="-1"></h2>
+          <p class="chapter-text" id="chapter-text"></p>
+          <div class="reveal" id="reveal" hidden aria-live="polite"></div>
+          <button class="primary" id="interact"></button>
+          <button class="primary" id="next" hidden>去下一站 <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="chapter-art" id="chapter-art"></div>
+      </div>
+      <div class="journey-footer"><button class="text-btn" id="previous" aria-label="上一站">← 上一页</button><span id="progress"></span><button class="text-btn" id="restart" aria-label="回到首页">回到首页 ↗</button></div>
+    </section>
+    <section class="letter-scene scene" id="letter" hidden aria-labelledby="letter-title">
+      <article class="letter-paper">
+        <div class="paper-top"><span>CHRISTMAS LETTER</span><span>12 / 24 · 2026</span></div>
+        <div class="letter-flourish" aria-hidden="true">✦</div>
+        <h2 id="letter-title" tabindex="-1">亲爱的秀秀：</h2>
+        <div class="letter-writing">
+          <p>圣诞快乐呀。</p>
+          <p>想了很久该送你什么，最后决定把这些有一点笨拙、却很认真的喜欢，都藏进这个小小的圣诞故事里。</p>
+          <p>我希望你平安、健康、快乐，做喜欢的事，睡得好一点，笑得多一点。也希望在你的生活里，我能成为一个想到就会觉得温暖的人。</p>
+          <p>如果今年的冬天很冷，就记得有人在偷偷盼着你好。以后每个下雪的日子，我都想找个理由见你。</p>
+          <p>愿你的世界永远亮晶晶，也愿我有机会，陪你看更多次雪。</p>
+          <p class="letter-last">圣诞快乐，我最想祝福的秀秀。<br>愿你未来的每一个冬天，都有数不尽的温暖与欢喜。<br>也愿我有幸，陪你度过更多美好的日子。</p>
+          <div class="letter-sign"><span>很喜欢你的</span><strong>WuQi</strong><span class="small-heart" aria-hidden="true">♡</span></div>
+        </div>
+        <div class="letter-actions"><button class="letter-button" id="hug">收下一个隔空拥抱 ♡</button><button class="letter-restart" id="read-again">再读一次</button></div>
+        <p class="hug-note" id="hug-note" hidden aria-live="polite">抱到啦。秀秀，晚安，圣诞快乐。♡</p>
+      </article>
+    </section>
+    <dialog id="secret" class="secret-dialog" aria-labelledby="secret-title">
+      <button class="dialog-close" aria-label="合上悄悄话" id="close-secret">×</button>
+      <div class="secret-mark" aria-hidden="true">♡</div>
+      <h2 id="secret-title">有一句，想偷偷告诉你</h2>
+      <p id="secret-text" aria-live="polite"></p>
+      <div class="secret-from">—— WuQi</div>
+      <button class="letter-button" id="more-secret">再听一句 <span id="secret-count"></span></button>
+    </dialog>
+    <div class="spark-layer" id="spark-layer" aria-hidden="true"></div>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
